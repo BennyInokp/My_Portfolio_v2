@@ -2,26 +2,26 @@
 // Portfolio Data - Single source of truth
 const portfolioItems = [
     {
-        title: "Talckatoo",
+        title: "Talckatoo – Social Communication Platform",
         image: "assets/images/talckatoo.png",
         url: "https://talckatoo.me/",
-        categories: ["Communication", "Translation", "AI", "Social"],
-        alt: "AI-powered communication platform"
+        categories: ["Communication", "Translation", "Social"],
+        alt: "Communication platform"
     },
     {
-        title: "Taaleem",
+        title: "Buka Stores – Online Food Ordering App",
+        image: "assets/images/foods.png",
+        url: "https://github.com/BennyInokp/Buka-stores",
+        categories:  ["Food Delivery", "Restaurant App", "E-commerce"],
+        alt: "Online food ordering app"
+    },
+    {     title: "Taaleem – Online Learning Platform",
         image: "assets/images/taaleem.png",
         url: "https://www.taaleem.ma/",
-        categories: ["EdTech", "LMS", "eLearning"],
-        alt: "Educational platform with ML recommendations"
+        categories: ["EdTech", "eLearning"],
+        alt: "Educational platform"
     },
-    {
-        title: "RentWheels",
-        image: "assets/images/bookme.png",
-        url: "https://github.com/NickEmma/car-rental-app",
-        categories: ["AutoTech", "Microservices", "Go"],
-        alt: "Car rental microservices architecture"
-    }
+
 ];
 
 // Generate portfolio items

@@ -1,37 +1,6 @@
 
 const blogPosts = [
-    {
-        title: "Building Go Microservices at Scale",
-        image: "assets/images/golang.png",
-        category: "Backend Architecture",
-        date: "Mar 10, 2025",
-        url: "https://medium.com/@nicholasemmanuel321/building-a-scalable-backend-in-go-using-microservices-%EF%B8%8F-bddb3a2d227b",
-        author: "Nicholas Emmanuel"
-    },
-    {
-        title: "MLOps Pipeline Design Patterns",
-        image: "assets/images/MLOps.png",
-        category: "Machine Learning",
-        date: "Mar 10, 2025",
-        url: "https://medium.com/@nicholasemmanuel321/how-to-set-up-an-mlops-project-a-step-by-step-guide-for-production-ready-ml-74c66ff78617",
-        author: "Nicholas Emmanuel"
-    },
-    {
-        title: "Unleashing the Potential of AI",
-        image: "assets/images/ai.webp",
-        category: "Artificial Intelligence",
-        date: "Mar 20, 2023",
-        url: "https://medium.com/@nicholasemmanuel321/unleashing-the-potential-of-ai-transforming-industries-and-enhancing-lives-1a3a5d8a648b",
-        author: "Nicholas Emmanuel"
-    },
-    {
-        title: "The Future of API Security",
-        image: "assets/images/owasp.webp",
-        category: "API Security",
-        date: "Mar 26, 2024",
-        url: "https://medium.com/@nicholasemmanuel321/understanding-the-owasp-top-10-protecting-web-applications-from-common-threats-1f2413c3c7b7",
-        author: "Nicholas Emmanuel"
-    }
+   
 ];
 
 // Generate Blog Posts

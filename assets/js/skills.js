@@ -1,24 +1,16 @@
 // Tech Stack Data - Single source of truth
 const techStack = [
-    // Languages
-    'Go', 'Python', 
-
+    // Frontend
+  'JavaScript', 'TypeScript', 'React.js', 'Next.js', 'Tailwind CSS', 'HTML', 'CSS',
+  
     // Backend & Frameworks
-    'Gin', 'FastAPI',      
+    'Node.js', 'Express.js',      
     
     // Databases
-    'PostgreSQL', 'MongoDB', 'Redis',  
+    'PostgreSQL', 'MongoDB',  
     
-    // Cloud & DevOps
-    'AWS', 'GCP', 
-    'Docker', 'Kubernetes', 
-    'Terraform', 'Prometheus', 'Grafana',
-    'GitHub Actions', 
-    
-    // MLOps & AI
-    'Kubeflow', 'PyTorch',
-    'Airflow', 'MLflow', 'TensorFlow',
-    
+    // Tools & Version Control
+  'Git', 'GitHub'
 ];
 
 // Generate slider items
